@@ -559,3 +559,23 @@ body{padding-left:250px}
  .hero h2.hero-headline{font-size:clamp(29px,8vw,38px);letter-spacing:-1.3px;margin-bottom:15px}
  .hero .hero-lead{font-size:13px;line-height:1.75}
 }
+
+
+/* Padronização dos ícones das especialidades — verde oficial FNC87 */
+.hero-roles{align-items:center!important;gap:14px!important}
+.hero-role{display:inline-flex!important;align-items:center!important;gap:8px!important}
+.hero-role .role-code{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:22px!important;height:22px!important;min-width:22px!important;max-width:22px!important;
+  color:#39FF14!important;font-size:19px!important;line-height:1!important;
+}
+.hero-role .role-chart{
+  display:block!important;flex:0 0 22px!important;
+  width:22px!important;height:22px!important;min-width:22px!important;max-width:22px!important;
+  min-height:22px!important;max-height:22px!important;
+  color:#39FF14!important;stroke:#39FF14!important;
+}
+@media(max-width:700px){
+  .hero-role .role-code{width:20px!important;height:20px!important;min-width:20px!important;max-width:20px!important;font-size:17px!important}
+  .hero-role .role-chart{flex-basis:20px!important;width:20px!important;height:20px!important;min-width:20px!important;max-width:20px!important;min-height:20px!important;max-height:20px!important}
+}
