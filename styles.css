@@ -532,3 +532,30 @@ body{padding-left:250px}
 .black-friday-image-actions{display:flex;align-items:center;justify-content:center;gap:18px;padding:14px 20px 18px}
 .black-friday-image-actions span{color:#87939e;font-size:10px}
 @media(max-width:600px){.black-friday-image-actions{flex-direction:column;gap:8px}.black-friday-image-actions .button{width:100%;text-align:center}}
+
+
+/* HERO — apresentação pessoal do fundador FNC87 */
+.hero-intro{margin:25px 0 12px}
+.hero-greeting{display:block;color:#B0B5BD;font:500 16px var(--font-body);margin-bottom:2px}
+.hero h1.hero-name{font-size:clamp(42px,5vw,62px);line-height:1.06;letter-spacing:-2.7px;margin:0 0 16px;max-width:none}
+.hero h1.hero-name span{color:var(--green)}
+.hero-roles{display:flex;align-items:center;flex-wrap:wrap;gap:13px;margin:0 0 25px}
+.hero-role{display:inline-flex;align-items:center;gap:8px;color:#E5E7EB;font:600 11px var(--font-title);letter-spacing:.1px}
+.role-code{color:#39FF14;font:700 20px/1 monospace}
+.role-chart{width:19px;height:19px;color:#39FF14;flex:none}
+.role-divider{height:20px;width:1px;background:rgba(161,161,170,.35)}
+.hero h2.hero-headline{font-size:clamp(31px,3.4vw,43px);line-height:1.13;letter-spacing:-1.8px;font-weight:800;max-width:690px;margin:0 0 18px}
+.hero h2.hero-headline span{color:#39FF14}
+.hero .hero-lead{font-size:14px;line-height:1.8;max-width:540px;margin-bottom:24px}
+.hero .hero-signature{margin-top:22px}
+@media(max-width:700px){
+ .hero-intro{margin:20px 0 10px}
+ .hero-greeting{font-size:14px}
+ .hero h1.hero-name{font-size:clamp(39px,10.5vw,52px);letter-spacing:-2px;margin-bottom:13px}
+ .hero-roles{gap:10px;margin-bottom:22px}
+ .hero-role{font-size:10px}
+ .role-code{font-size:18px}
+ .role-chart{width:17px;height:17px}
+ .hero h2.hero-headline{font-size:clamp(29px,8vw,38px);letter-spacing:-1.3px;margin-bottom:15px}
+ .hero .hero-lead{font-size:13px;line-height:1.75}
+}
