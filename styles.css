@@ -1101,3 +1101,22 @@ body{padding-left:250px}
     padding-left: 12px !important;
   }
 }
+
+
+/* FNC87 — mais altura para exibir as publicações sem recorte */
+@media (min-width: 1001px) {
+  body:has(.hero-services) .instagram-feed-card {
+    height: 370px !important;
+    min-height: 370px !important;
+    align-self: center !important;
+  }
+  body:has(.hero-services) .instagram-feed-content {
+    height: 300px !important;
+    min-height: 300px !important;
+    flex: 1 1 300px !important;
+    overflow: auto !important;
+  }
+  body:has(.hero-services) .instagram-feed-content feedsnap-feed {
+    min-height: 290px !important;
+  }
+}
