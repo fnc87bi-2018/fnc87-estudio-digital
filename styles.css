@@ -1120,3 +1120,68 @@ body{padding-left:250px}
     min-height: 290px !important;
   }
 }
+
+
+/* FNC87 — Feed Instagram também visível em tablets e celulares (layout gratuito em Grade) */
+@media (max-width: 1000px) {
+  body:has(.hero-services) .hero-services {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+    gap: 16px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 24px 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+  body:has(.hero-services) .hero-service-card {
+    display: none !important;
+  }
+  body:has(.hero-services) .instagram-feed-card {
+    display: flex !important;
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 310px !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+  body:has(.hero-services) .instagram-feed-content {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 245px !important;
+    height: auto !important;
+    flex: 1 1 auto !important;
+    overflow: hidden !important;
+  }
+  body:has(.hero-services) .instagram-feed-content feedsnap-feed {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+}
+@media (max-width: 700px) {
+  body:has(.hero-services) .hero-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0 !important;
+  }
+  body:has(.hero-services) .hero-copy {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+  body:has(.hero-services) .hero-services {
+    margin-top: 28px !important;
+  }
+  body:has(.hero-services) .instagram-feed-card {
+    border-radius: 15px !important;
+  }
+  body:has(.hero-services) .instagram-feed-content {
+    min-height: 230px !important;
+  }
+}
