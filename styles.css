@@ -680,3 +680,15 @@ body{padding-left:250px}
   margin-left:4px!important;
 }
 .shortcut-hint .arrow-mark{font-size:1.1em!important;margin-left:2px!important}
+
+
+/* Ícones de navegação vetoriais: sem caracteres emoji ou setas do sistema */
+.arrow-mark{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:15px!important;height:15px!important;min-width:15px!important;
+  color:#39FF14!important;background:none!important;padding:0!important;margin-left:5px!important;
+  border:0!important;border-radius:0!important;box-shadow:none!important;vertical-align:middle!important;
+}
+.arrow-mark-icon{display:block!important;width:100%!important;height:100%!important;overflow:visible}
+.button-primary .arrow-mark{color:#07140D!important}
+.shortcut-hint .arrow-mark{width:12px!important;height:12px!important;min-width:12px!important;margin-left:2px!important}
