@@ -1185,3 +1185,71 @@ body{padding-left:250px}
     min-height: 230px !important;
   }
 }
+
+
+/* MOBILE FIX — seletores diretos para compatibilidade com Safari/iOS */
+@media screen and (max-width: 1000px) {
+  .hero-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: min(100% - 36px, 720px) !important;
+    max-width: 720px !important;
+    gap: 22px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    overflow: visible !important;
+  }
+  aside.hero-services {
+    display: grid !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 20px 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: visible !important;
+  }
+  aside.hero-services > .hero-service-card {
+    display: none !important;
+  }
+  aside.hero-services > .instagram-feed-card {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 300px !important;
+    margin: 0 !important;
+  }
+  .instagram-feed-content {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 235px !important;
+    height: auto !important;
+    overflow: hidden !important;
+  }
+  .instagram-feed-content feedsnap-feed {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+}
+@media screen and (max-width: 700px) {
+  .hero-layout {width: calc(100% - 32px) !important}
+  aside.hero-services {margin-top: 24px !important}
+  aside.hero-services > .instagram-feed-card {min-height: 285px !important}
+  .instagram-feed-content {min-height: 220px !important}
+}
