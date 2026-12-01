@@ -1066,3 +1066,38 @@ body{padding-left:250px}
   }
   .instagram-feed-content {min-height:175px}
 }
+
+
+/* FNC87 — ampliar a área do Instagram sem perder os atalhos */
+@media (min-width: 1001px) {
+  body:has(.hero-services) .hero-layout {
+    grid-template-columns: minmax(0, 1.10fr) minmax(0, 1.20fr) !important;
+    gap: clamp(20px, 2vw, 32px) !important;
+  }
+  body:has(.hero-services) .hero-services {
+    grid-template-columns: minmax(155px, .62fr) minmax(320px, 1.38fr) !important;
+    gap: 12px !important;
+    padding-left: 18px !important;
+  }
+  body:has(.hero-services) .instagram-feed-card {
+    min-width: 0 !important;
+  }
+  body:has(.hero-services) .instagram-feed-content {
+    min-height: 250px !important;
+  }
+  body:has(.hero-services) .instagram-feed-content feedsnap-feed {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+}
+@media (min-width: 1001px) and (max-width: 1250px) {
+  body:has(.hero-services) .hero-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr) !important;
+    gap: 16px !important;
+  }
+  body:has(.hero-services) .hero-services {
+    grid-template-columns: minmax(135px, .58fr) minmax(285px, 1.42fr) !important;
+    padding-left: 12px !important;
+  }
+}
