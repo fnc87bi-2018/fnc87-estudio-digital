@@ -1015,7 +1015,7 @@ body{padding-left:250px}
   .instagram-feed-top strong {font:700 12px var(--font-title);color:#f8fafc}
   .instagram-feed-top small {font:400 9px var(--font-body);color:#9ca3af}
   .instagram-live-dot {width:7px;height:7px;margin-left:auto;flex:none;border-radius:50%;background:#39ff14;box-shadow:0 0 10px #39ff14}
-  .instagram-feed-content {display:grid;place-items:center;flex:1;min-height:220px;padding:14px}
+  .instagram-feed-content {display:block;flex:1;min-height:220px;padding:0;overflow:hidden}
   .instagram-feed-placeholder {max-width:235px;text-align:center;display:flex;flex-direction:column;align-items:center}
   .instagram-placeholder-icon {
     width:48px;height:48px;display:grid;place-items:center;border-radius:15px;margin-bottom:10px;
