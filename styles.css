@@ -1525,3 +1525,78 @@ body{padding-left:250px}
     font-size: 7px !important;
   }
 }
+
+
+
+/* FNC87 — página Como funciona: jornada visual, dinâmica e responsiva */
+.page-processo {background:#080d12}
+.page-processo .process-hero {
+  position:relative;isolation:isolate;overflow:hidden;
+  padding:94px 0 76px;
+  background:radial-gradient(ellipse at 78% 18%,rgba(34,197,94,.13),transparent 38%),linear-gradient(115deg,#080d12 0%,#0c1518 55%,#0a1016 100%);
+  border-bottom:1px solid rgba(148,163,184,.13);
+}
+.process-hero-inner {position:relative;z-index:2}
+.process-hero h1 {max-width:850px;font:800 clamp(42px,5.3vw,68px)/1.08 var(--font-title);letter-spacing:-2.8px;margin:26px 0 18px}
+.process-hero h1 span,.process-section-heading h2 span,.process-cta-inner h2 span {color:var(--green)}
+.process-hero .page-lead {max-width:680px;color:#aebbc9;font-size:15px;line-height:1.9;margin-bottom:26px}
+.process-hero-cta {min-height:48px}
+.process-hero-note {display:flex;align-items:center;gap:10px;margin-top:25px;color:#8e9baa;font-size:11px}
+.process-hero-orbit {position:absolute;z-index:1;border:1px solid rgba(57,255,20,.13);border-radius:50%;pointer-events:none}
+.process-hero-orbit.orbit-a {width:520px;height:520px;right:-150px;top:-330px;box-shadow:0 0 0 45px rgba(57,255,20,.018),0 0 0 90px rgba(57,255,20,.012)}
+.process-hero-orbit.orbit-b {width:300px;height:300px;right:8%;bottom:-260px;border-color:rgba(148,163,184,.1)}
+.process-journey {padding:78px 0 84px;background:linear-gradient(180deg,#080d12,#0b1118)}
+.process-section-heading {display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:42px}
+.process-section-heading h2 {font:800 clamp(29px,3.5vw,42px)/1.15 var(--font-title);letter-spacing:-1.5px;margin:15px 0 0}
+.process-section-heading>p {max-width:390px;color:#93a1b1;font-size:12px;line-height:1.9;margin:0 0 4px}
+.process-timeline {position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.process-timeline:before {content:"";position:absolute;top:37px;left:8%;right:8%;height:1px;background:linear-gradient(90deg,rgba(57,255,20,.1),rgba(57,255,20,.55),rgba(57,255,20,.1));pointer-events:none}
+.process-step-card {position:relative;z-index:1;min-width:0;padding:22px 20px 20px;border:1px solid rgba(148,163,184,.16);border-radius:15px;background:linear-gradient(155deg,rgba(18,30,39,.96),rgba(9,16,22,.98));box-shadow:0 12px 28px rgba(0,0,0,.16);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.process-step-card:hover {transform:translateY(-7px);border-color:rgba(57,255,20,.48);box-shadow:0 18px 38px rgba(0,0,0,.28),0 0 24px rgba(57,255,20,.07)}
+.process-step-top {display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}
+.process-step-number {font:800 13px var(--font-title);color:#39ff72;letter-spacing:1px}
+.process-step-icon {display:grid;place-items:center;width:48px;height:48px;border-radius:13px;color:#39ff72;background:rgba(57,255,20,.09);border:1px solid rgba(57,255,20,.18);box-shadow:0 0 20px rgba(57,255,20,.06)}
+.process-step-icon svg {width:23px;height:23px}
+.process-step-label {font:700 8px var(--font-title);letter-spacing:1.35px;color:#6fda91;margin-bottom:9px}
+.process-step-card h3 {font:700 16px/1.35 var(--font-title);margin:0 0 10px;color:#f5f8fa}
+.process-step-card>p {font-size:11px;line-height:1.85;color:#9eacba;min-height:82px;margin:0 0 20px}
+.process-step-result {border-top:1px solid rgba(148,163,184,.13);padding-top:13px;display:flex;flex-direction:column;gap:5px}
+.process-step-result b {font:700 9px var(--font-title);color:#dce7df}
+.process-step-result span {font-size:10px;line-height:1.65;color:#829292}
+.process-assurance {display:flex;align-items:center;gap:15px;margin-top:25px;padding:18px 20px;border:1px solid rgba(57,255,20,.2);border-radius:12px;background:linear-gradient(100deg,rgba(57,255,20,.07),rgba(13,24,25,.55))}
+.process-assurance-icon {display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:rgba(57,255,20,.13);color:#39ff72;font-size:17px;font-weight:700}
+.process-assurance strong {font:700 11px var(--font-title);color:#e8f2eb}
+.process-assurance p {margin:4px 0 0;color:#9eacba;font-size:10px;line-height:1.7}
+.process-cta-band {position:relative;overflow:hidden;padding:60px 0;background:radial-gradient(ellipse at 15% 50%,rgba(34,197,94,.12),transparent 38%),linear-gradient(110deg,#10251e,#101c25 65%,#0c151c);border-top:1px solid rgba(57,255,20,.13)}
+.process-cta-inner {display:flex;align-items:center;justify-content:space-between;gap:30px}
+.process-cta-inner>div {max-width:700px}
+.process-cta-inner h2 {font:800 clamp(26px,3.3vw,39px)/1.2 var(--font-title);letter-spacing:-1.2px;margin:14px 0 10px}
+.process-cta-inner p {max-width:620px;color:#a6b4c1;font-size:12px;line-height:1.85;margin:0}
+.process-cta-inner>.button {flex:none}
+@media(max-width:900px) {
+  .process-timeline {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .process-timeline:before {display:none}
+  .process-step-card>p {min-height:65px}
+}
+@media(max-width:700px) {
+  .page-processo .process-hero {padding:65px 0 54px}
+  .process-hero h1 {font-size:clamp(38px,10vw,52px);letter-spacing:-1.8px;margin:21px 0 15px}
+  .process-hero .page-lead {font-size:13px}
+  .process-hero-orbit.orbit-a {width:300px;height:300px;right:-190px;top:-190px}
+  .process-journey {padding:55px 0 58px}
+  .process-section-heading {display:block;margin-bottom:28px}
+  .process-section-heading>p {margin-top:14px}
+  .process-timeline {grid-template-columns:1fr;gap:12px}
+  .process-step-card {padding:18px 17px}
+  .process-step-top {margin-bottom:17px}
+  .process-step-card>p {min-height:0;margin-bottom:16px}
+  .process-step-result {padding-top:11px}
+  .process-assurance {align-items:flex-start;padding:15px}
+  .process-cta-band {padding:48px 0}
+  .process-cta-inner {display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+  .process-cta-inner>.button {width:100%}
+}
+@media(prefers-reduced-motion:reduce) {
+  .process-step-card {transition:none}
+  .process-step-card:hover {transform:none}
+}
