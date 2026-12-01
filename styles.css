@@ -661,3 +661,22 @@ body{padding-left:250px}
  .shortcut-grid>a.shortcut-item,.shortcut-icon{transition:none}
  .shortcut-grid>a.shortcut-item:hover{transform:none}
 }
+
+
+/* Setas sem emoji: acabamento alinhado à identidade visual FNC87 */
+.arrow-mark{
+  display:inline-block!important;
+  color:#39FF14!important;
+  background:transparent!important;
+  font-family:Arial,sans-serif!important;
+  font-size:1em!important;
+  font-weight:700!important;
+  line-height:1!important;
+  vertical-align:baseline!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  margin-left:4px!important;
+}
+.shortcut-hint .arrow-mark{font-size:1.1em!important;margin-left:2px!important}
