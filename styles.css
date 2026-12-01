@@ -782,3 +782,133 @@ body{padding-left:250px}
   body:has(.hero-services) .hero-service-card{min-height:70px!important}
   body:has(.hero-services) .hero-service-icon{width:46px!important;height:46px!important}
 }
+
+
+/* FNC87 — acabamento LED verde e composição desktop centralizada */
+@media (min-width: 1001px) {
+  body:has(.hero-services) .hero {
+    isolation: isolate;
+    background:
+      radial-gradient(ellipse at 82% 42%, rgba(16, 112, 61, .16), transparent 38%),
+      linear-gradient(112deg, #080d12 0%, #0b1218 58%, #07130f 100%) !important;
+  }
+
+  body:has(.hero-services) .hero::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    top: -132px;
+    right: -12%;
+    width: 70%;
+    height: 235px;
+    border-bottom: 2px solid rgba(57, 255, 20, .92);
+    border-radius: 0 0 52% 48%;
+    transform: rotate(-7deg);
+    filter: drop-shadow(0 0 3px #39ff14) drop-shadow(0 0 10px rgba(57,255,20,.52));
+    opacity: .88;
+  }
+
+  body:has(.hero-services) .hero-layout,
+  body:has(.hero-services) .hero-bottom {
+    position: relative;
+    z-index: 1;
+    width: min(calc(100% - 72px), 1480px) !important;
+    max-width: 1480px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  body:has(.hero-services) .hero-layout {
+    grid-template-columns: minmax(0, 1.42fr) minmax(310px, .82fr) !important;
+    gap: clamp(26px, 3vw, 48px) !important;
+  }
+
+  body:has(.hero-services) .hero::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    left: -8%;
+    bottom: -106px;
+    width: 118%;
+    height: 210px;
+    border-top: 2px solid rgba(57, 255, 20, .95);
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-2deg);
+    filter: drop-shadow(0 -2px 4px #39ff14) drop-shadow(0 0 13px rgba(57,255,20,.56));
+    opacity: .92;
+  }
+
+  body:has(.hero-services) .hero-services {
+    position: relative;
+    z-index: 1;
+  }
+
+  body:has(.hero-services) .trust-strip {
+    position: relative;
+    z-index: 2;
+    background: rgba(9, 14, 18, .96) !important;
+    border-top: 1px solid rgba(148, 163, 184, .12) !important;
+    border-bottom: 1px solid rgba(148, 163, 184, .10) !important;
+  }
+
+  body:has(.hero-services) .site-footer {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    background: #070b0f !important;
+    border-top: 1px solid rgba(148, 163, 184, .10) !important;
+  }
+
+  body:has(.hero-services) .site-footer::before {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    top: -78px;
+    left: -8%;
+    width: 116%;
+    height: 130px;
+    border-top: 1px solid rgba(57, 255, 20, .46);
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-1.5deg);
+    filter: drop-shadow(0 -1px 5px rgba(57,255,20,.45));
+  }
+
+  body:has(.hero-services) .site-footer .footer-main,
+  body:has(.hero-services) .site-footer .footer-bottom {
+    position: relative;
+    z-index: 1;
+  }
+
+  body:has(.hero-services) .site-footer .footer-main {
+    min-height: 54px !important;
+    padding: 9px 0 7px !important;
+  }
+
+  body:has(.hero-services) .site-footer .footer-brand {
+    width: 104px !important;
+  }
+
+  body:has(.hero-services) .site-footer .footer-links {
+    gap: 20px !important;
+  }
+
+  body:has(.hero-services) .site-footer .footer-links a {
+    font-size: 10px !important;
+  }
+
+  body:has(.hero-services) .site-footer .footer-bottom {
+    padding: 6px 0 8px !important;
+    font-size: 7px !important;
+    opacity: .72;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(.hero-services) .hero::before,
+  body:has(.hero-services) .hero::after,
+  body:has(.hero-services) .site-footer::before {
+    filter: none;
+  }
+}
