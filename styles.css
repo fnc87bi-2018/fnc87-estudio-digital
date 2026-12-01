@@ -1473,3 +1473,55 @@ body{padding-left:250px}
     font-size: 7px !important;
   }
 }
+
+
+/* FNC87 — rodapé mais leve e compacto */
+.site-footer .footer-main {
+  min-height: 0 !important;
+  padding: 22px 0 18px !important;
+  gap: 20px !important;
+}
+.site-footer .footer-brand {
+  width: 128px !important;
+  max-width: 128px !important;
+  flex: 0 0 128px !important;
+}
+.site-footer .footer-brand img {
+  width: 100% !important;
+  max-height: 76px !important;
+  object-fit: contain !important;
+}
+.site-footer .footer-links {
+  gap: 18px !important;
+}
+.site-footer .footer-links a {
+  font-size: 10px !important;
+}
+.site-footer .footer-bottom {
+  padding: 10px 0 12px !important;
+  font-size: 8px !important;
+}
+@media (max-width: 700px) {
+  .site-footer .footer-main {
+    padding: 18px 0 14px !important;
+    gap: 14px !important;
+  }
+  .site-footer .footer-brand {
+    width: 112px !important;
+    max-width: 112px !important;
+    flex-basis: 112px !important;
+  }
+  .site-footer .footer-brand img {
+    max-height: 66px !important;
+  }
+  .site-footer .footer-links {
+    gap: 10px 14px !important;
+  }
+  .site-footer .footer-links a {
+    font-size: 9px !important;
+  }
+  .site-footer .footer-bottom {
+    padding: 9px 0 11px !important;
+    font-size: 7px !important;
+  }
+}
