@@ -912,3 +912,36 @@ body{padding-left:250px}
     filter: none;
   }
 }
+
+
+/* CORREÇÃO DE OFFSET — evita somar o recuo antigo do body à sidebar atual */
+@media (min-width: 1001px) {
+  body:has(.hero-services) {
+    padding-left: 0 !important;
+  }
+
+  body:has(.hero-services) .top-glow {
+    left: 242px !important;
+  }
+
+  body:has(.hero-services) main,
+  body:has(.hero-services) .site-footer {
+    margin-left: 242px !important;
+  }
+}
+
+/* Em tablets, a navegação volta ao topo e não deve reservar coluna lateral */
+@media (min-width: 901px) and (max-width: 1000px) {
+  body:has(.hero-services) {
+    padding-left: 0 !important;
+  }
+
+  body:has(.hero-services) main,
+  body:has(.hero-services) .site-footer {
+    margin-left: 0 !important;
+  }
+
+  body:has(.hero-services) .top-glow {
+    left: 0 !important;
+  }
+}
