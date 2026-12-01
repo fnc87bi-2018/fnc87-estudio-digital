@@ -1253,3 +1253,93 @@ body{padding-left:250px}
   aside.hero-services > .instagram-feed-card {min-height: 285px !important}
   .instagram-feed-content {min-height: 220px !important}
 }
+
+
+/* FINAL MOBILE VISIBILITY FIX — restore service shortcuts and Instagram */
+@media screen and (max-width: 1000px) {
+  .hero-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: calc(100% - 32px) !important;
+    max-width: 720px !important;
+    min-height: 0 !important;
+    gap: 22px !important;
+    margin-inline: auto !important;
+    overflow: visible !important;
+  }
+  .hero-copy {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  .hero-services,
+  aside.hero-services {
+    display: grid !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-rows: auto !important;
+    gap: 12px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 12px 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: visible !important;
+    order: 2 !important;
+  }
+  .hero-services > .hero-service-card,
+  aside.hero-services > .hero-service-card {
+    display: grid !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    min-height: 76px !important;
+    height: auto !important;
+    padding: 12px 15px !important;
+    grid-template-columns: 52px minmax(0, 1fr) 18px !important;
+    gap: 12px !important;
+  }
+  .hero-services > .instagram-feed-card,
+  aside.hero-services > .instagram-feed-card {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 300px !important;
+    height: auto !important;
+    margin: 8px 0 0 !important;
+    order: 2 !important;
+  }
+  .instagram-feed-content {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 235px !important;
+    height: auto !important;
+    overflow: hidden !important;
+  }
+  .instagram-feed-content feedsnap-feed {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+}
+@media screen and (max-width: 700px) {
+  .hero-services > .hero-service-card {min-height: 68px !important}
+  .hero-services > .instagram-feed-card {min-height: 285px !important}
+}
