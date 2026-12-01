@@ -1408,3 +1408,68 @@ body{padding-left:250px}
     line-height: 1 !important;
   }
 }
+
+
+/* FNC87 — correção FeedSnap no mobile: remover fallback gigante e conter o widget */
+@media screen and (max-width: 700px) {
+  aside.hero-services > .instagram-feed-card {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: #0b1115 !important;
+    border: 1px solid rgba(57,255,20,.28) !important;
+    border-radius: 14px !important;
+  }
+  .instagram-feed-top {
+    display: flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 12px 13px !important;
+  }
+  .instagram-feed-content,
+  #fnc87-instagram-feed {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    text-align: left !important;
+  }
+  .instagram-feed-content feedsnap-feed,
+  #fnc87-instagram-feed feedsnap-feed {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  /* Neutraliza dimensões fixas que podem ser herdadas pelo conteúdo interno do widget */
+  .instagram-feed-content feedsnap-feed *,
+  #fnc87-instagram-feed feedsnap-feed * {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .instagram-feed-footer {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    gap: 5px 10px !important;
+    width: 100% !important;
+    padding: 9px 12px !important;
+    font-size: 7px !important;
+  }
+}
