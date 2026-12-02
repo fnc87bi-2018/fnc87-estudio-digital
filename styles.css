@@ -1655,3 +1655,27 @@ body:not(.page-investimento) .site-footer{background:linear-gradient(100deg,#0d1
 body:not(.page-investimento) .site-footer .footer-bottom{border-top-color:rgba(205,166,95,.2)}
 body:not(.page-investimento) .button-primary{box-shadow:0 8px 28px rgba(34,197,94,.18),0 0 0 1px rgba(205,166,95,.08)}
 @media(max-width:700px){.site-christmas-ribbon{position:sticky;top:0;min-height:38px;padding:8px 8px;gap:8px;font-size:7px;letter-spacing:1.1px}}
+
+/* FNC87 · acessório natalino temporário sobre as marcas */
+.brand-image,.brand,.footer-brand{position:relative}
+.brand-image:after{
+ content:"";position:absolute;z-index:5;top:1%;left:51%;width:35px;height:29px;
+ background:
+ radial-gradient(circle at 88% 13%,#fff 0 5px,transparent 5.8px),
+ linear-gradient(to bottom,transparent 0 72%,#f5f2e9 73% 100%),
+ linear-gradient(145deg,#ed3346 0%,#c51f35 68%,#9d1429 100%);
+ clip-path:polygon(3% 100%,13% 61%,35% 28%,62% 4%,74% 32%,100% 100%);
+ filter:drop-shadow(1px 3px 3px rgba(0,0,0,.48));
+ transform:rotate(10deg);pointer-events:none
+}
+.brand:not(.brand-image):after{
+ content:"";position:absolute;z-index:5;top:0;left:28%;width:30px;height:25px;
+ background:
+ radial-gradient(circle at 88% 13%,#fff 0 4.5px,transparent 5px),
+ linear-gradient(to bottom,transparent 0 72%,#f5f2e9 73% 100%),
+ linear-gradient(145deg,#ed3346 0%,#c51f35 68%,#9d1429 100%);
+ clip-path:polygon(3% 100%,13% 61%,35% 28%,62% 4%,74% 32%,100% 100%);
+ filter:drop-shadow(1px 3px 3px rgba(0,0,0,.48));transform:rotate(10deg);pointer-events:none
+}
+.footer-brand:after{content:"";position:absolute;z-index:5;top:-5%;left:29%;width:24px;height:21px;background:radial-gradient(circle at 88% 13%,#fff 0 4px,transparent 4.5px),linear-gradient(to bottom,transparent 0 72%,#f5f2e9 73% 100%),linear-gradient(145deg,#ed3346,#c51f35 68%,#9d1429);clip-path:polygon(3% 100%,13% 61%,35% 28%,62% 4%,74% 32%,100% 100%);filter:drop-shadow(1px 2px 2px rgba(0,0,0,.48));transform:rotate(10deg);pointer-events:none}
+@media(max-width:700px){.brand-image:after{width:30px;height:25px;left:51%}.brand:not(.brand-image):after{width:25px;height:21px}}
