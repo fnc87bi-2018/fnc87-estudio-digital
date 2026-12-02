@@ -1600,3 +1600,31 @@ body{padding-left:250px}
   .process-step-card {transition:none}
   .process-step-card:hover {transform:none}
 }
+
+/* FNC87 · tema sazonal de Natal na página de investimento */
+.page-investimento .page-hero{
+ background:
+ radial-gradient(ellipse at 84% 8%,rgba(188,42,57,.16),transparent 32%),
+ radial-gradient(ellipse at 10% 70%,rgba(34,197,94,.14),transparent 36%),
+ linear-gradient(115deg,#09140f 0%,#101820 58%,#11151b 100%);
+ border-bottom:1px solid rgba(205,166,95,.22);
+}
+.page-investimento .page-hero:after{
+ content:"✦   ❄   ✧";display:block;position:absolute;right:7%;top:30px;
+ color:rgba(218,190,132,.48);font-size:26px;letter-spacing:22px;pointer-events:none;
+}
+.christmas-season{position:relative;overflow:hidden;border-top:1px solid rgba(203,164,94,.2);border-bottom:1px solid rgba(203,164,94,.22);background:linear-gradient(100deg,#10291e,#17231f 55%,#321a20)}
+.christmas-season:before,.christmas-season:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(208,177,116,.14);border-radius:50%;top:-125px}
+.christmas-season:before{left:5%}.christmas-season:after{right:5%}
+.christmas-season-inner{min-height:92px;display:flex;align-items:center;justify-content:center;gap:18px;text-align:left;padding-top:15px;padding-bottom:15px}
+.christmas-season-mark{display:grid;place-items:center;width:42px;height:42px;flex:none;border:1px solid rgba(211,178,111,.45);border-radius:50%;color:#e4c98e;font-size:22px;background:rgba(205,166,95,.08)}
+.christmas-season-inner strong{font:800 10px var(--font-title);letter-spacing:2px;color:#e4c98e}
+.christmas-season-inner p{margin:5px 0 0;color:#c6d4ca;font-size:11px;line-height:1.6}
+.christmas-season-spark{color:#d8bd83;letter-spacing:9px;font-size:17px;margin-left:20px}
+.pricing-preview{margin:16px 0 20px;padding:7px;border:1px solid rgba(34,197,94,.2);border-radius:10px;background:#0a1319}
+.pricing-preview img{display:block;width:100%;height:auto;aspect-ratio:1200/680;object-fit:cover;border-radius:6px}
+.pricing-preview figcaption{padding:8px 5px 3px;color:#91a59a;font-size:8px;letter-spacing:.3px;line-height:1.5}
+.page-investimento .pricing-card{border-color:rgba(204,174,112,.2)}
+.page-investimento .pricing-card.featured{border-color:rgba(54,207,121,.58);box-shadow:0 15px 45px rgba(34,197,94,.09),0 0 0 1px rgba(205,166,95,.08)}
+.page-investimento .pricing-validity{border-color:rgba(205,166,95,.38);background:rgba(205,166,95,.08);color:#e2c98e}
+@media(max-width:600px){.christmas-season-inner{justify-content:flex-start;gap:12px}.christmas-season-spark{display:none}.christmas-season-inner p{font-size:10px}.page-investimento .page-hero:after{right:3%;font-size:18px;letter-spacing:10px}}
