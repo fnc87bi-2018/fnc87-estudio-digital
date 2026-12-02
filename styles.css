@@ -1633,11 +1633,25 @@ body{padding-left:250px}
 body:not(.page-investimento){background-image:
  radial-gradient(ellipse at 92% 4%,rgba(153,36,51,.075),transparent 28%),
  radial-gradient(ellipse at 4% 58%,rgba(34,197,94,.055),transparent 30%)}
-.site-christmas-ribbon{position:relative;z-index:30;display:flex;align-items:center;justify-content:center;gap:13px;min-height:34px;padding:7px 16px;background:linear-gradient(90deg,#102b20 0%,#17251e 48%,#351b22 100%);border-bottom:1px solid rgba(210,178,113,.28);color:#d6c18f;font:700 8px var(--font-title);letter-spacing:1.55px;text-align:center}
+.site-christmas-ribbon{position:sticky;top:0;z-index:1002;box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:center;gap:13px;min-height:40px;padding:9px 16px;background:linear-gradient(90deg,#123b29 0%,#17251e 48%,#4a2028 100%);border-top:1px solid rgba(210,178,113,.38);border-bottom:1px solid rgba(210,178,113,.42);box-shadow:0 5px 22px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.04);color:#e5d2a2;font:700 9px var(--font-title);letter-spacing:1.7px;text-align:center}
 .site-christmas-ribbon i{width:4px;height:4px;border-radius:50%;background:#3bd77b;box-shadow:0 0 9px #3bd77b}
 .site-christmas-ribbon>span:not(.christmas-ribbon-star){color:#d9e6dc}
-.christmas-ribbon-star{color:#e2c98e;font-size:13px;line-height:1}
+.christmas-ribbon-star{color:#f0d79a;font-size:15px;line-height:1;text-shadow:0 0 12px rgba(231,198,123,.45)}
 .site-header{border-bottom-color:rgba(205,166,95,.16)}
 .site-header .main-nav a.active{ text-decoration-color:#d2b16f}
 .site-footer{border-top:1px solid rgba(205,166,95,.2)}
 @media(max-width:700px){.site-christmas-ribbon{gap:8px;min-height:32px;padding:7px 9px;font-size:7px;letter-spacing:1px}.christmas-ribbon-star{font-size:11px}}
+
+/* Natal FNC87 — presença visual reforçada em todas as páginas */
+body:not(.page-investimento){background-color:#080f11}
+body:not(.page-investimento) .page-hero,
+body:not(.page-investimento) .hero,
+body:not(.page-investimento) .process-hero{
+ background-image:radial-gradient(ellipse at 88% 12%,rgba(151,37,52,.13),transparent 31%),radial-gradient(ellipse at 7% 83%,rgba(34,197,94,.12),transparent 34%),linear-gradient(115deg,rgba(10,24,19,.2),rgba(8,15,19,.08));
+}
+body:not(.page-investimento) .section-heading .eyebrow,
+body:not(.page-investimento) .page-hero .eyebrow{color:#c8b078}
+body:not(.page-investimento) .site-footer{background:linear-gradient(100deg,#0d1d16,#0a1117 55%,#211319);border-top:1px solid rgba(205,166,95,.32)}
+body:not(.page-investimento) .site-footer .footer-bottom{border-top-color:rgba(205,166,95,.2)}
+body:not(.page-investimento) .button-primary{box-shadow:0 8px 28px rgba(34,197,94,.18),0 0 0 1px rgba(205,166,95,.08)}
+@media(max-width:700px){.site-christmas-ribbon{position:sticky;top:0;min-height:38px;padding:8px 8px;gap:8px;font-size:7px;letter-spacing:1.1px}}
