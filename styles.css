@@ -1628,3 +1628,16 @@ body{padding-left:250px}
 .page-investimento .pricing-card.featured{border-color:rgba(54,207,121,.58);box-shadow:0 15px 45px rgba(34,197,94,.09),0 0 0 1px rgba(205,166,95,.08)}
 .page-investimento .pricing-validity{border-color:rgba(205,166,95,.38);background:rgba(205,166,95,.08);color:#e2c98e}
 @media(max-width:600px){.christmas-season-inner{justify-content:flex-start;gap:12px}.christmas-season-spark{display:none}.christmas-season-inner p{font-size:10px}.page-investimento .page-hero:after{right:3%;font-size:18px;letter-spacing:10px}}
+
+/* FNC87 · identidade sazonal de Natal em todo o site */
+body:not(.page-investimento){background-image:
+ radial-gradient(ellipse at 92% 4%,rgba(153,36,51,.075),transparent 28%),
+ radial-gradient(ellipse at 4% 58%,rgba(34,197,94,.055),transparent 30%)}
+.site-christmas-ribbon{position:relative;z-index:30;display:flex;align-items:center;justify-content:center;gap:13px;min-height:34px;padding:7px 16px;background:linear-gradient(90deg,#102b20 0%,#17251e 48%,#351b22 100%);border-bottom:1px solid rgba(210,178,113,.28);color:#d6c18f;font:700 8px var(--font-title);letter-spacing:1.55px;text-align:center}
+.site-christmas-ribbon i{width:4px;height:4px;border-radius:50%;background:#3bd77b;box-shadow:0 0 9px #3bd77b}
+.site-christmas-ribbon>span:not(.christmas-ribbon-star){color:#d9e6dc}
+.christmas-ribbon-star{color:#e2c98e;font-size:13px;line-height:1}
+.site-header{border-bottom-color:rgba(205,166,95,.16)}
+.site-header .main-nav a.active{ text-decoration-color:#d2b16f}
+.site-footer{border-top:1px solid rgba(205,166,95,.2)}
+@media(max-width:700px){.site-christmas-ribbon{gap:8px;min-height:32px;padding:7px 9px;font-size:7px;letter-spacing:1px}.christmas-ribbon-star{font-size:11px}}
