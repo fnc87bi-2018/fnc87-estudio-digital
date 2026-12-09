@@ -1699,3 +1699,26 @@ body:not(.page-investimento) .button-primary{box-shadow:0 8px 28px rgba(34,197,9
 }
 .footer-brand:after{width:31px;height:26px;top:-7px;left:48%}
 @media(max-width:700px){.brand-image:after,.brand:not(.brand-image):after{width:36px;height:30px;left:48%;top:-2px}}
+
+
+/* Formulário de contato FNC87 — integração Resend */
+.contact-form-wrap{max-width:900px;margin:42px 0 0;padding:30px;background:linear-gradient(145deg,rgba(34,197,94,.07),rgba(21,27,35,.96) 42%);border:1px solid rgba(34,197,94,.22);border-radius:14px}
+.contact-form-heading>span{font:700 9px 'Montserrat',sans-serif;letter-spacing:1.6px;color:#22C55E}
+.contact-form-heading h2{font-size:26px;margin:12px 0 8px}
+.contact-form-heading p{max-width:620px;color:#A1A1AA;font-size:12px;line-height:1.8;margin:0 0 24px}
+.contact-form-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.contact-form-fields label{display:flex;flex-direction:column;gap:8px;color:#D1D5DB;font:600 11px 'Montserrat',sans-serif}
+.contact-form-fields input,.contact-form-fields select,.contact-form-fields textarea{width:100%;padding:13px 14px;border:1px solid rgba(161,161,170,.24);border-radius:8px;background:#0B1016;color:#F3F4F6;font:400 13px 'Poppins',sans-serif;outline:none}
+.contact-form-fields input:focus,.contact-form-fields select:focus,.contact-form-fields textarea:focus{border-color:#22C55E;box-shadow:0 0 0 3px rgba(34,197,94,.10)}
+.contact-form-fields input::placeholder,.contact-form-fields textarea::placeholder{color:#737B86}
+.contact-form-fields select{color-scheme:dark}
+.contact-form-fields textarea{resize:vertical;min-height:130px}
+.contact-form-message{grid-column:1/-1}
+.contact-form-trap{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.contact-form-actions{display:flex;align-items:center;gap:18px;margin-top:22px;flex-wrap:wrap}
+.contact-form-actions button:disabled{opacity:.65;cursor:wait}
+.contact-form-status{margin:0;color:#9299A3;font-size:11px}
+.contact-form-status.is-loading{color:#FACC15}
+.contact-form-status.is-success{color:#4ADE80}
+.contact-form-status.is-error{color:#F87171}
+@media(max-width:700px){.contact-form-wrap{padding:22px 18px;margin-top:30px}.contact-form-fields{grid-template-columns:1fr}.contact-form-message{grid-column:auto}.contact-form-heading h2{font-size:23px}.contact-form-actions{align-items:flex-start;flex-direction:column}}
