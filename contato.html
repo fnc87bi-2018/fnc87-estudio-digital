@@ -34,6 +34,33 @@
  .page-contato #contact-form .contact-form-actions .button{width:100%}
 }
 </style>
+<style id="contact-details-layout">
+.page-contato .contact-layout{display:grid;grid-template-columns:minmax(240px,.78fr) minmax(0,1.35fr);align-items:stretch;gap:26px;margin-top:10px}
+.page-contato .contact-grid{display:flex;flex-direction:column;gap:12px;min-width:0}
+.page-contato .contact-list-item{display:block;width:100%;min-width:0;padding:18px 20px;border:1px solid rgba(34,197,94,.2);border-radius:12px;background:linear-gradient(145deg,rgba(34,197,94,.055),rgba(15,23,32,.88));transition:border-color .2s,transform .2s}
+.page-contato .contact-list-item:hover{border-color:rgba(34,197,94,.55);transform:translateY(-2px)}
+.page-contato .contact-list-item>span{display:block;font:700 9px 'Montserrat',sans-serif;letter-spacing:1.5px;color:#22c55e}
+.page-contato .contact-list-item h2{font:700 clamp(15px,1.35vw,19px)/1.35 'Montserrat',sans-serif;letter-spacing:-.35px;overflow-wrap:anywhere;margin:7px 0 3px}
+.page-contato .contact-list-item p{font-size:10px;line-height:1.6;color:#a1a1aa;margin:0 0 7px}
+.page-contato .contact-list-item b{font:600 10px 'Poppins',sans-serif;color:#39e66f}
+.page-contato .contact-form-wrap{width:100%;max-width:none;min-width:0;margin:0;padding:25px}
+.page-contato .contact-form-heading h2{font-size:clamp(21px,2vw,26px);margin:8px 0}
+.page-contato .contact-form-heading p{font-size:11px;line-height:1.65;margin-bottom:17px}
+.page-contato #contact-form .contact-form-fields{gap:14px 16px!important}
+.page-contato #contact-form .contact-form-fields textarea{min-height:112px}
+.page-contato #contact-form .contact-form-actions{margin-top:16px}
+@media(max-width:900px){.page-contato .contact-layout{grid-template-columns:minmax(210px,.75fr) minmax(0,1.25fr);gap:16px}.page-contato .contact-list-item{padding:15px}}
+@media(max-width:700px){
+ .page-contato .contact-layout{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:4px}
+ .page-contato .contact-grid{gap:10px}
+ .page-contato .contact-list-item{padding:15px 17px}
+ .page-contato .contact-list-item h2{font-size:16px}
+ .page-contato .contact-form-wrap{padding:21px 17px}
+ .page-contato .contact-form-heading h2{font-size:22px}
+ .page-contato #contact-form .contact-form-fields{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+ .page-contato #contact-form .contact-form-message{grid-column:auto}
+}
+</style>
 </head><body>
 <div class="top-glow"></div>
 <div class="site-christmas-ribbon" role="note"><span class="christmas-ribbon-star">✦</span><span>DEZEMBRO FNC87</span><i></i><span>Que seu próximo projeto brilhe em 2027.</span><span class="christmas-ribbon-star">✧</span></div>
@@ -43,25 +70,37 @@
 <nav class="main-nav" aria-label="Navegação principal">
 <a href="index.html" data-page="inicio">Início</a><a href="sobre.html" data-page="sobre">Minha história</a><a href="servicos.html" data-page="servicos">Serviços</a><a href="portfolio.html" data-page="portfolio">Portfólio</a><a href="processo.html" data-page="processo">Como funciona</a><a class="active" href="contato.html" data-page="contato">Contato</a>
 <a href="investimento.html" data-page="investimento">Investimento</a></nav><div class="sidebar-bottom"><span class="sidebar-caption">ESTRATÉGIA · TECNOLOGIA · CRESCIMENTO</span><a class="button button-small button-primary header-cta" href="contato.html">Solicitar orçamento ↗</a><span class="sidebar-version">FNC87 | ESTÚDIO DIGITAL</span></div></div></header>
-<main class="inner-page page-contato"><section class="page-hero"><div class="container"><div class="eyebrow"><i></i>VAMOS CONVERSAR</div><h1>Seu próximo passo <span>começa aqui.</span></h1><p class="page-lead">Conte um pouco sobre sua ideia. Vamos conversar e encontrar o melhor caminho para sua presença digital.</p></div></section><section class="page-content"><div class="container"><div class="contact-grid"><a class="contact-card" href="https://wa.me/5551992381725?text=Ol%C3%A1!%20Quero%20conhecer%20os%20servi%C3%A7os%20da%20FNC87." target="_blank" rel="noopener"><span>WHATSAPP</span><h2>(51) 99238-1725</h2><p>Converse diretamente com a FNC87.</p><b>Iniciar conversa ↗</b></a><a class="contact-card" href="https://www.instagram.com/fnc87_estudio_digital/" target="_blank" rel="noopener"><span>INSTAGRAM</span><h2>@fnc87_estudio_digital</h2><p>Acompanhe nossos projetos e novidades.</p><b>Visitar perfil ↗</b></a></div>
-<div class="contact-form-wrap">
-  <div class="contact-form-heading"><span>FALE COM A FNC87</span><h2>Conte sobre seu projeto.</h2><p>Preencha os dados abaixo. Sua mensagem será encaminhada diretamente para nossa equipe.</p></div>
-  <form id="contact-form" class="contact-form">
-    <div class="contact-form-fields">
-      <label>Seu nome *<input name="name" type="text" autocomplete="name" maxlength="120" required placeholder="Como podemos chamar você?"></label>
-      <label>Seu e-mail *<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="voce@exemplo.com"></label>
-      <label>WhatsApp <input name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="(00) 00000-0000"></label>
-      <label>O que você procura? *
-        <select name="project" required>
-          <option value="">Selecione uma opção</option>
-          <option>Landing page</option><option>Site institucional</option><option>Loja virtual / e-commerce</option><option>Identidade visual</option><option>Manutenção de site</option><option>Outro projeto</option>
-        </select>
-      </label>
-      <label class="contact-form-message">Conte um pouco sobre sua ideia *<textarea name="message" rows="5" minlength="10" maxlength="5000" required placeholder="Descreva seu projeto, objetivo ou dúvida..."></textarea></label>
-      <label class="contact-form-trap" aria-hidden="true">Não preencher<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
-    </div>
-    <div class="contact-form-actions"><button class="button button-primary" type="submit">Enviar mensagem ↗</button><p id="contact-form-status" class="contact-form-status" role="status" aria-live="polite">* Campos obrigatórios.</p></div>
-  </form>
+<main class="inner-page page-contato"><section class="page-hero"><div class="container"><div class="eyebrow"><i></i>VAMOS CONVERSAR</div><h1>Seu próximo passo <span>começa aqui.</span></h1><p class="page-lead">Conte um pouco sobre sua ideia. Vamos conversar e encontrar o melhor caminho para sua presença digital.</p></div></section><section class="page-content"><div class="container"><div class="contact-layout">
+  <div class="contact-grid" aria-label="Canais de contato da FNC87">
+    <a class="contact-card contact-list-item" href="https://wa.me/5551992381725?text=Ol%C3%A1!%20Quero%20conhecer%20os%20servi%C3%A7os%20da%20FNC87." target="_blank" rel="noopener">
+      <span>WHATSAPP</span><h2>(51) 99238-1725</h2><p>Converse diretamente com a FNC87.</p><b>Iniciar conversa ↗</b>
+    </a>
+    <a class="contact-card contact-list-item" href="mailto:contato@fnc87.com.br">
+      <span>E-MAIL</span><h2>contato@fnc87.com.br</h2><p>Envie sua mensagem por e-mail.</p><b>Enviar e-mail ↗</b>
+    </a>
+    <a class="contact-card contact-list-item" href="https://www.instagram.com/fnc87_estudio_digital/" target="_blank" rel="noopener">
+      <span>INSTAGRAM</span><h2>@fnc87_estudio_digital</h2><p>Acompanhe nossos projetos e novidades.</p><b>Visitar perfil ↗</b>
+    </a>
+  </div>
+  <div class="contact-form-wrap">
+    <div class="contact-form-heading"><span>FALE COM A FNC87</span><h2>Conte sobre seu projeto.</h2><p>Preencha os dados abaixo. Sua mensagem será encaminhada diretamente para nossa equipe.</p></div>
+    <form id="contact-form" class="contact-form">
+      <div class="contact-form-fields">
+        <label>Seu nome *<input name="name" type="text" autocomplete="name" maxlength="120" required placeholder="Como podemos chamar você?"></label>
+        <label>Seu e-mail *<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="voce@exemplo.com"></label>
+        <label>WhatsApp <input name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="(00) 00000-0000"></label>
+        <label>O que você procura? *
+          <select name="project" required>
+            <option value="">Selecione uma opção</option>
+            <option>Landing page</option><option>Site institucional</option><option>Loja virtual / e-commerce</option><option>Identidade visual</option><option>Manutenção de site</option><option>Outro projeto</option>
+          </select>
+        </label>
+        <label class="contact-form-message">Conte um pouco sobre sua ideia *<textarea name="message" rows="5" minlength="10" maxlength="5000" required placeholder="Descreva seu projeto, objetivo ou dúvida..."></textarea></label>
+        <label class="contact-form-trap" aria-hidden="true">Não preencher<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div class="contact-form-actions"><button class="button button-primary" type="submit">Enviar mensagem ↗</button><p id="contact-form-status" class="contact-form-status" role="status" aria-live="polite">* Campos obrigatórios.</p></div>
+    </form>
+  </div>
 </div>
 <p class="contact-note">FNC87 | Estúdio Digital — PRESENÇA DIGITAL QUE GERA RESULTADOS.</p></div></section></main><footer class="site-footer"><div class="container footer-main"><a class="footer-brand footer-brand-complete" href="index.html"><img src="assets/logo_branding_image_on_a_transparent_background.png" alt="FNC87 | Estúdio Digital — Presença digital que gera resultados."></a><div class="footer-links"><a href="investimento.html">Investimento</a><a href="sobre.html">Minha história</a><a href="servicos.html">Serviços</a><a href="portfolio.html">Portfólio</a><a href="contato.html">Contato</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> FNC87 | Estúdio Digital. Todos os direitos reservados.</span><span>ESTRATÉGIA · TECNOLOGIA · CRESCIMENTO</span></div></footer>
   <div class="floating-social" aria-label="Redes sociais da FNC87" style="position:fixed!important;right:22px!important;bottom:22px!important;left:auto!important;top:auto!important;z-index:2147483000!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:12px!important;width:56px!important;height:auto!important;max-width:56px!important;pointer-events:auto!important;">
