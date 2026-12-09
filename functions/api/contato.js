@@ -54,7 +54,7 @@ export async function onRequestPost({ request, env }) {
       },
       body: JSON.stringify({
         from: "FNC87 | Estúdio Digital <contato@fnc87.com.br>",
-        to: ["fnc87.bi@gmail.com"],
+        to: ["fnc87.ed@gmail.com"],
         reply_to: email,
         subject: `Novo contato pelo site — ${name}`,
         text
