@@ -6,7 +6,35 @@
 <meta property="og:site_name" content="FNC87 | Estúdio Digital"><meta property="og:url" content="https://fnc87.com.br/contato.html"><meta name="description" content="FNC87 | Estúdio Digital — Presença digital que gera resultados.">
 <title>Contato | FNC87</title><link rel="icon" href="assets/simbolo-fnc87.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=contato-layout-20261209">
+<style id="contact-form-layout-fix">
+/* Correção estrutural isolada da página de contato */
+.page-contato .contact-form-wrap{width:100%;max-width:960px;margin:42px auto 0;padding:clamp(22px,3vw,34px);box-sizing:border-box}
+.page-contato #contact-form{display:block;width:100%;margin:0}
+.page-contato #contact-form .contact-form-fields{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start;gap:20px 22px!important;width:100%}
+.page-contato #contact-form .contact-form-fields>label{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:8px!important;min-width:0;width:100%;margin:0;color:#d1d5db;font:600 11px 'Montserrat',sans-serif;line-height:1.5}
+.page-contato #contact-form .contact-form-fields input,
+.page-contato #contact-form .contact-form-fields select,
+.page-contato #contact-form .contact-form-fields textarea{display:block!important;position:static!important;float:none!important;width:100%!important;min-width:0!important;max-width:100%!important;min-height:48px;padding:13px 14px!important;margin:0!important;box-sizing:border-box!important;border:1px solid rgba(161,161,170,.28)!important;border-radius:8px!important;background:#0b1016!important;color:#f3f4f6!important;font:400 13px 'Poppins',sans-serif!important;line-height:1.5!important}
+.page-contato #contact-form .contact-form-fields textarea{min-height:145px!important;resize:vertical}
+.page-contato #contact-form .contact-form-fields select{color-scheme:dark}
+.page-contato #contact-form .contact-form-fields input:focus,
+.page-contato #contact-form .contact-form-fields select:focus,
+.page-contato #contact-form .contact-form-fields textarea:focus{outline:none;border-color:#22c55e!important;box-shadow:0 0 0 3px rgba(34,197,94,.12)}
+.page-contato #contact-form .contact-form-message{grid-column:1/-1}
+.page-contato #contact-form .contact-form-trap{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.page-contato #contact-form .contact-form-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px}
+.page-contato #contact-form .contact-form-status{margin:0;font-size:11px}
+.page-contato .contact-note{margin-top:44px}
+@media(max-width:700px){
+ .page-contato .contact-form-wrap{margin-top:28px;padding:22px 18px}
+ .page-contato #contact-form .contact-form-fields{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}
+ .page-contato #contact-form .contact-form-message{grid-column:auto}
+ .page-contato #contact-form .contact-form-actions{align-items:stretch;flex-direction:column}
+ .page-contato #contact-form .contact-form-actions .button{width:100%}
+}
+</style>
+</head><body>
 <div class="top-glow"></div>
 <div class="site-christmas-ribbon" role="note"><span class="christmas-ribbon-star">✦</span><span>DEZEMBRO FNC87</span><i></i><span>Que seu próximo projeto brilhe em 2027.</span><span class="christmas-ribbon-star">✧</span></div>
 <header class="site-header sidebar-nav"><div class="container nav-wrap">
@@ -81,4 +109,3 @@
 </body>
 </html>
 
-<script src="script.js"></script></body></html>
