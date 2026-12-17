@@ -1760,3 +1760,28 @@ body:not(.page-investimento) .button-primary{box-shadow:0 8px 28px rgba(34,197,9
     margin-inline: auto !important;
   }
 }
+
+
+/* FNC87 — ampliar a imagem da publicação única no FeedSnap */
+@media (min-width: 1001px) {
+  body:has(.hero-services) .instagram-feed-content {
+    padding: 10px 14px !important;
+  }
+  body:has(.hero-services) .instagram-feed-content feedsnap-feed {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+  body:has(.hero-services) .instagram-feed-content feedsnap-feed img {
+    display: block !important;
+    width: min(100%, 270px) !important;
+    max-width: 270px !important;
+    height: auto !important;
+    max-height: 265px !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+  }
+  body:has(.hero-services) .instagram-feed-content feedsnap-feed a {
+    max-width: 100% !important;
+  }
+}
